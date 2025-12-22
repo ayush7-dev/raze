@@ -1,94 +1,13 @@
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  background: radial-gradient(circle at top, #0b1020, #05070d);
-  color: white;
-  text-align: center;
-}
-
-nav {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  background: rgba(5,7,13,0.9);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 40px;
-  z-index: 1000;
-}
-
-nav ul {
-  list-style: none;
-  display: flex;
-  gap: 25px;
-}
-
-nav a {
-  color: #bbb;
-  text-decoration: none;
-  transition: 0.3s;
-}
-
-nav a:hover {
-  color: #7b61ff;
-}
-
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-}
-
-.glow {
-  color: #7b61ff;
-  text-shadow: 0 0 15px #7b61ff, 0 0 30px #5a3bff;
-}
-
-.hero {
-  padding: 140px 20px 100px;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 14px 30px;
-  background: linear-gradient(135deg, #7b61ff, #5a3bff);
-  color: white;
-  text-decoration: none;
-  border-radius: 12px;
-  font-weight: bold;
-  box-shadow: 0 0 25px #7b61ff;
-}
-
-.features {
-  padding: 80px 20px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-  max-width: 900px;
-  margin: auto;
-}
-
-.card {
-  background: rgba(20,25,45,0.8);
-  padding: 25px;
-  border-radius: 16px;
-  box-shadow: 0 0 20px rgba(123,97,255,0.3);
-}
-
-.discord {
-  padding: 80px 20px;
-}
-
-footer {
-  padding: 20px;
-  background: #05070d;
-  margin-top: 40px;
-}
+body{margin:0;font-family:Poppins,sans-serif;background:#05070d;color:#fff;text-align:center}
+nav{position:fixed;top:0;width:100%;height:70px;background:#05070d;display:flex;justify-content:space-between;align-items:center;padding:0 40px}
+.logo-img{height:36px}
+.invite-btn{color:#7b61ff;text-decoration:none;font-weight:bold}
+.hero{padding:140px 20px 60px}
+.glow{text-shadow:0 0 30px #7b61ff}
+.stats{display:flex;justify-content:center;gap:40px;padding:40px 20px}
+.stat-card{background:#0f1424;padding:25px 40px;border-radius:18px;box-shadow:0 0 25px rgba(123,97,255,.45)}
+.stat-card h2{font-size:42px;margin:0;color:#7b61ff}
+.features{padding:80px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:1000px;margin:auto}
+.card{background:#0f1424;padding:24px;border-radius:18px;box-shadow:0 0 20px rgba(123,97,255,.35)}
+footer{padding:20px;background:#000}
